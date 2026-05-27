@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>GitHub CI/CD Demo</title>
+<style>
+body {
+font-family: Arial; text-align: center;
+background-color: #eef2f3; padding: 30px;
+}
+h1 {
+color: #333;
+}
+.step {
+background-color: white; margin: 15px auto; padding: 15px;
+width: 300px; border-radius: 8px;
+box-shadow: 0px 0px 5px gray;
+}
+button {
+padding: 10px 20px; background-color: blue; color: white;
+border: none;
+ 
+border-radius: 5px; cursor: pointer;
+}
+#result {
+margin-top: 20px; font-size: 20px; color: green;
+font-weight: bold;
+}
+</style>
+</head>
+<body>
+<h1>Git, GitHub & CI/CD Workflow</h1>
+<div class="step">1. Developer writes code using Git</div>
+<div class="step">2. Code pushed to GitHub Repository</div>
+<div class="step">3. CI/CD Pipeline starts automatically</div>
+<div class="step">4. Application Testing</div>
+<div class="step">5. Deployment to Server</div>
+<button onclick="deployApp()">Run CI/CD</button>
+<div id="result"></div>
+<script>
+function deployApp() { document.getElementById("result").innerHTML =
+"Build Successful! Application Deployed.";
+}
+</script>
+<h4> Created by NISHANTH.S (175)</h4>
+</body>
+</html>
